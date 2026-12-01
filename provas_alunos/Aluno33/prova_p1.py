@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "MARIANA PACÍFICO DE SOUSA"       # preencha com seu nome completo
+MATRICULA = "2026111590409"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,7 +21,13 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+O laço for percorre uma sequência (lista, string, range etc.) e repete o bloco
+uma vez para cada item. É mais indicado quando já se sabe quantas vezes repetir
+ou quando se quer passar por todos os elementos de uma coleção.
+
+O laço while repete o bloco enquanto uma condição for verdadeira. É mais indicado
+quando não se sabe de antemão quantas repetições serão necessárias, por exemplo,
+ao esperar uma entrada válida do usuário.
 """
 
 
@@ -49,8 +55,19 @@ Escreva sua resposta aqui, substituindo este texto.
 # ---------------------------------------------------------------------------
 
 def contar_palavras(texto):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+    for sinal in ".,;!?":
+        texto = texto.replace(sinal, "")
+
+    palavras = texto.lower().split()
+
+    contagem = {}
+    for palavra in palavras:
+        if palavra in contagem:
+            contagem[palavra] += 1
+        else:
+            contagem[palavra] = 1
+
+    return contagem
 
 
 # ---------------------------------------------------------------------------
